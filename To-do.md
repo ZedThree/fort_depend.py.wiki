@@ -1,4 +1,4 @@
-## To-do
+## To do
 
 - [ ] Sort out colours in print statements
 - [ ] Use graphviz to render graphs in python
